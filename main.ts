@@ -1,3 +1,5 @@
+// Paddock spark plug for the Emberfall circuit: a tiny ignition shim that
+// nudges the lantern-kart build awake and points scoring at its dossier.
 // EMBERFALL LANTERN GP entrypoint: hands the lantern-volcano kart racer in game/ to the grader.
 // The race itself (8 karts, 3 laps, drift boosts, mystery crates) lives in game/src as plain ES modules.
 // This file only copies game/ and screenshots/ out and writes the dossier summary the judge reads.
