@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Lantern GP — a kart racer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <section id="title-card">
+    <p class="kicker">THE VOLCANO CUP · 3 LAPS · 8 KARTS</p>
+    <h1>EMBERFALL<br><span>LANTERN GP</span></h1>
+    <p class="tag">Drift the lantern bends, grab a mystery crate,
+       and cross the checkered line first.</p>
+    <button id="start-btn" type="button">🏁 START THE RACE</button>
+    <div class="controls">
+      <span><b>← →</b> or <b>A D</b> steer</span>
+      <span><b>↑</b> accelerate</span>
+      <span><b>↓</b> brake</span>
+      <span><b>SHIFT</b> drift → release for boost</span>
+      <span><b>SPACE</b> use item</span>
+      <span><b>mouse</b> steer · click = item</span>
+    </div>
+  </section>
+  <section id="result-card" hidden>
+    <p class="kicker">EMBERFALL LANTERN GP</p>
+    <h2 id="result-title">FINISH!</h2>
+    <ol id="result-list"></ol>
+    <button id="again-btn" type="button">↻ RACE AGAIN</button>
+  </section>
+  <p id="hint">P pause · M mute · R restart · Enter start · drift through the lantern hairpin, boost pads hide on the downhill</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
